@@ -4,7 +4,7 @@ The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRC
 
 # Guide to specific parameters
 
-For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/main/Examples/KerrBHScalarField/params.txt) in the current Kerr black hole example.
+For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/GRChomboFixedBackground/blob/main/Examples/KerrBHScalarField/params.txt) in the current binary black hole example.
 
 ## Important parameters for fixed backgrounds
 
