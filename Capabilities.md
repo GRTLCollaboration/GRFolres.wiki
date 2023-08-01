@@ -16,8 +16,8 @@ GRModified uses a lot of the features and follows a similar design philosophy to
 
 The following are things for which we know code exists in some form with some member(s) of the collaboration. Our goal is always to add code to the public repository after a reasonable period of testing (usually after a research article using the code has been accepted for publication). However, there is sometimes a lag in this happening since we have higher standards for public code that often necessitate a rewrite of even working and well-tested code. If you plan to develop one of these features we suggest you [Contact us](https://github.com/GRChombo/GRChombo/wiki/Contact-us) to see if we already have code that we can share with you (at your own risk!).
 
-* EsGB initial conditions - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: S Brady/K Clough)
+* EsGB initial conditions - The CTTK approach has been adapted for EsGB. (GRChombo responsible members: S Brady/K Clough)
 
-* Cubic Horndeski gravity - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: T França/P Figueras)
+* Cubic Horndeski gravity - The equations for cubic Horndeski gravity have been implemented and should be added to GRModified. (GRChombo responsible members: T França/P Figueras)
 
-* High dimensional Gauss-Bonnet gravity - It should be straightforward to implement the FLRW metric with expansion driven by the average value of the energy density and pressure over the grid. This is not implemented yet but exists in our imagination :-) (GRChombo responsible members: S Yao/P Figueras)
+* High dimensional Gauss-Bonnet gravity - The equations for Einstein-Gauss-Bonnet theory in 4+1 dimensions have been implemented as in GRModified using the Cartoon formalism :-) (GRChombo responsible members: S Yao/P Figueras)
