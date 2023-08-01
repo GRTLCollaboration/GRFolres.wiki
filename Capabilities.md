@@ -35,6 +35,6 @@ The following are things for which we know code exists in some form with some me
 
 * EsGB initial conditions - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: S Brady/K Clough)
 
-* Cubic Horndeski gravity - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: T França/K Clough)
+* Cubic Horndeski gravity - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: T França/P Figueras)
 
-* FLRW background - It should be straightforward to implement the FLRW metric with expansion driven by the average value of the energy density and pressure over the grid. This is not implemented yet but exists in our imagination :-) (GRChombo responsible members: J Aurrekoetxea/K Clough)
+* High dimensional Gauss-Bonnet gravity - It should be straightforward to implement the FLRW metric with expansion driven by the average value of the energy density and pressure over the grid. This is not implemented yet but exists in our imagination :-) (GRChombo responsible members: S Yao/P Figueras)
