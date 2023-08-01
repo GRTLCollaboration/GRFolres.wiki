@@ -1,4 +1,4 @@
-GRChomboModifiedGravity uses a lot of the features and follows a similar design philosophy to [GRChombo](https://github.com/GRChombo/GRChombo/wiki). The key difference is that the matter content is evolved on a background which has an analytic form, rather than one that evolves dynamically.
+GRModified uses a lot of the features and follows a similar design philosophy to [GRChombo](https://github.com/GRChombo/GRChombo/wiki). The key difference is that the matter content is evolved on a background which has an analytic form, rather than one that evolves dynamically.
 
 However, the backgrounds necessarily assume that the backreaction of the matter onto the metric is negligible, which is a good assumption when its energy density is small compared to the typical energy scales of the curvature of the spacetime. A common example is evolving a scalar field on a fixed Schwarzschild black hole background in the case where it is dark matter with a small local density. Of course, this code will then not be usable where the backreaction should play an important role, for example, where one is interested in the impact of the matter on the gravitational wave signal.
 
