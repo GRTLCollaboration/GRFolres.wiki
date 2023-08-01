@@ -13,6 +13,7 @@
 * [[Doing physics with GRModified | Doing physics with GRModified]]
   * [[Existing examples | Existing examples]]
   * [[Guide to parameters | Guide to parameters]]
+  * [[Variable Conventions | Variable Conventions]]
   * [[Adding examples|Adding examples]]
 
 * [[Contributing to GRModified | Contributing to GRModified]]
