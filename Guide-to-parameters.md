@@ -9,15 +9,13 @@ For the purposes of this page, we will refer to the [params.txt](https://github.
 ## Modified puncture gauge
 
 The most important parameters are the ones that control the regridding. If you want to fix the mesh hierarchy, you will need to set the regrid intervals to zero, i.e.
-   * `regrid_interval   = 0   0   0   0   0   0`
+   * `a0`
 so that the regridding only happens for the initial data. Note that the default for
-   * `tag_buffer_size = 0`
+   * `b0`
 so that the tagged zones are not extended. This is because the fixed background code tags square boxes, and we want their size to be specific.
 
 ## Coupling and potential
 
-* `scalar_mass` = $M \mu$ sets the ratio between the scalar field mass, $\mu$, and the mass of the BH $M$.
-* `scalar_amplitude` is the initial the amplitude of the field
-* `bh_mass` is the mass parameter of the BH, $M$, usually set to 1.
-* `bh_velocity` in the case of a boosted BH, is the velocity of the boost, in units of c.
-* `bh_spin` is the BH spin parameter a in the case of a Kerr metric - the dimensionless spin is then $a/M$.
+* `lambda_GB` = $M \mu$ sets the ratio between the scalar field mass, $\mu$, and the mass of the BH $M$.
+* `cutoff_GB` is the initial the amplitude of the field
+* `factor_GB` is the mass parameter of the BH, $M$, usually set to 1.
