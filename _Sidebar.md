@@ -13,7 +13,6 @@
 * [[Doing physics with GRChomboFixedBackground | Doing physics with GRChomboFixedBackground]]
   * [[Existing examples | Existing examples]]
   * [[Guide to parameters | Guide to parameters]]
-  * [[Extraction and integration | Extraction and integration]]
   * [[Adding examples|Adding examples]]
 
 * [[Contributing to GRChomboFixedBackground | Contributing to GRChomboFixedBackground]]
