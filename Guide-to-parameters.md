@@ -6,7 +6,7 @@ The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRC
 
 For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/ModifiedGravity/tree/main/Examples/EsGBBinaryBH/params.txt) in the current binary black hole example.
 
-## Important parameters for modified gravity
+## Modified puncture gauge
 
 The most important parameters are the ones that control the regridding. If you want to fix the mesh hierarchy, you will need to set the regrid intervals to zero, i.e.
    * `regrid_interval   = 0   0   0   0   0   0`
@@ -14,7 +14,7 @@ so that the regridding only happens for the initial data. Note that the default 
    * `tag_buffer_size = 0`
 so that the tagged zones are not extended. This is because the fixed background code tags square boxes, and we want their size to be specific.
 
-## Initial Data parameters
+## Coupling and potential
 
 * `scalar_mass` = $M \mu$ sets the ratio between the scalar field mass, $\mu$, and the mass of the BH $M$.
 * `scalar_amplitude` is the initial the amplitude of the field
