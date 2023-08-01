@@ -15,7 +15,7 @@
   * [[Guide to parameters | Guide to parameters]]
   * [[Adding examples|Adding examples]]
 
-* [[Contributing to GRModified | Contributing to GRChomboFixedBackground]]
+* [[Contributing to GRModified | Contributing to GRModified]]
 
 * [[Contact us | Contact us]]
 
