@@ -10,12 +10,12 @@
   * [[Running examples | Running examples]]
   * [[Visualising outputs|Visualising outputs]]
 
-* [[Doing physics with GRChomboFixedBackground | Doing physics with GRChomboFixedBackground]]
+* [[Doing physics with GRModified | Doing physics with GRModified]]
   * [[Existing examples | Existing examples]]
   * [[Guide to parameters | Guide to parameters]]
   * [[Adding examples|Adding examples]]
 
-* [[Contributing to GRChomboFixedBackground | Contributing to GRChomboFixedBackground]]
+* [[Contributing to GRModified | Contributing to GRModified]]
 
 * [[Contact us | Contact us]]
 
