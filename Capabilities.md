@@ -33,8 +33,8 @@ It is straightforward in principle to adapt this to simulate other types of matt
 
 The following are things for which we know code exists in some form with some member(s) of the collaboration. Our goal is always to add code to the public repository after a reasonable period of testing (usually after a research article using the code has been accepted for publication). However, there is sometimes a lag in this happening since we have higher standards for public code that often necessitate a rewrite of even working and well-tested code. If you plan to develop one of these features we suggest you [Contact us](https://github.com/GRChombo/GRChombo/wiki/Contact-us) to see if we already have code that we can share with you (at your own risk!).
 
-* Massive vector (Proca) fields - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: T Helfer/K Clough)
+* EsGB initial conditions - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: S Brady/K Clough)
 
-* Massive tensor fields - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: J Masden/J Aurrekoetxea/K Clough)
+* Cubic Horndeski gravity - The matter class for a massive vector field has been implemented in GRChomboFixedBackground. (GRChombo responsible members: T França/K Clough)
 
 * FLRW background - It should be straightforward to implement the FLRW metric with expansion driven by the average value of the energy density and pressure over the grid. This is not implemented yet but exists in our imagination :-) (GRChombo responsible members: J Aurrekoetxea/K Clough)
