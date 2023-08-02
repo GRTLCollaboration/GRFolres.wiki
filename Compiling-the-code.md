@@ -11,7 +11,7 @@ Clone the GRModified repository locally using
 
     git clone https://github.com/GRChombo/ModifiedGravity.git
 
-If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRChomboFixedBackground repository unless you have contacted us about an update.
+If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRChomboModified repository unless you have contacted us about an update.
 
 You should have already set the shell environment variable `CHOMBO_HOME` as the path to the Chombo library using a command like:
 
