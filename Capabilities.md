@@ -2,14 +2,16 @@ GRModified uses a lot of the features and follows a similar design philosophy to
 
 ## Current key features in the public code
 
-* Modified puncture gauge - The code calculates the evolution for the matter variables only, assuming a specific background metric. The evolution is templated over a matter class and a background, so that either can easily be swapped in. The metric values and their derivatives are calculated exactly at each point from their analytic form, whereas the matter fields are evolved using a 4th order Runge-Kutta time integration and their spatial derivatives are calculated with the same finite difference stencils used in GRChombo. The matter evolution equations are written using in the ADM formalism (there is no need for the BSSN decomposition in the case in which the metric is not evolving).
+* Modified puncture gauge - The equations are written in a formalism that differs from the standard BSSN or CCZ4 approach by adding extra functions $a(x)$ and $b(x)$ (depending on the coordinates), which modify the speed of propagation of the gauge modes and ensure well-posedness when adding the modified gravity contributions.
 
-* Coupling and potential - GRChomboFixedBackground adopts all the boundary conditions available in the GRChombo:
-    - periodic boundary conditions,
-    - non periodic boundary conditions that allow outgoing waves (Sommerfeld)
-    - holding the boundary values constant (static)
-    - extrapolation at linear and zeroth order
-    - enforcement of reflective symmetries (e.g., because the domain is symmetric in x -> -x).
+* Matrix inversion - For $4\partial ST$ (and other modified gravity theories) the additional terms that add up to the right hand side (rhs) of the $3+1$ variables include terms which depend (linearly) on the time derivative of those variables. Therefore, in order to solve the full non-linear equations one needs to express the rhs of those variables as a linear system. The function that computes the matrix on the lhs and solves the linear system is written in the class EsGB (using the library LAPACK) and is called in the class ModifiedCCZ4
+
+* Coupling and potential - The EsGB class is templated over the coupling to the modified gravity terms and the potential of the scalar field, which computes the following parameters:
+    - dfdphi: the derivative of the coupling $f(\phi)$ with respect to $\phi$.
+    - df2dphi2: the second derivative of the coupling $f(\phi)$ with respect to $\phi$.
+    - g2: the coupling to the square of the kinetic term of the scalar field.
+    - V_of_phi: the potential of the scalar field.
+    - dVdphi: the derivative of the potential respect to $\phi$.
 
 
 ## Forthcoming features
