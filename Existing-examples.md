@@ -1,4 +1,4 @@
-# $4\partial ST$ Binary BH example
+# $\bf{4\partial ST}$ Binary BH example
 
 This is an example in which a binary black hole evolves in $4\partial ST$, either scalarising initially for the Type I coupling or after the merger for the Type II couplings (if the coupling is strong enough and with a negative sign). See [this work](https://inspirehep.net/literature/2144158) and [this other work](https://inspirehep.net/literature/2672311).
 
