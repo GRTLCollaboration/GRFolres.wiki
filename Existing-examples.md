@@ -1,11 +1,7 @@
-# EsGB Binary BH example
+# $4\partial ST$ Binary BH example
 
-This is an example in which a complex scalar field evolves around a black hole that is boosted in the x direction. It is essentially the set up used to measure the dynamical friction in the relativistic study [here](https://inspirehep.net/literature/2660885). 
+This is an example in which a binary black hole evolves in $4\partial ST$, either scalarising initially for the Type I coupling or after the merger for the Type II couplings (if the coupling is strong enough and with a negative sign). See [this work](https://inspirehep.net/literature/2144158) and [this other work](https://inspirehep.net/literature/2672311).
 
-It includes diagnostics that measure the fluxes of energy and linear momentum at a given radius that can be reconciled to the dynamical friction effects and the gain in energy and momentum of the spacetime. Note that whilst energy is conserved due to the time symmetry of the metric, linear momentum is not because there is no translational symmetry of the metric in the x direction, this is why the latter component has an additional source term (that is in effect the dynamical friction).
+# EsGB Kerr BH example
 
-# 4dST Kerr BH example
-
-The background is a stationary Kerr solution in Kerr Schild coordinates, and the matter content is a real scalar field that asymptotes to a constant density value (a spatially constant field with a time varying amplitude). It is similar to the set up described in [this work](https://inspirehep.net/literature/1830474).
-
-It includes diagnostics that measure the fluxes of energy and angular momentum at a given radius that can be reconciled to the gain in energy and momentum of the spacetime. Since the background has symmetries in the time and angular directions, these are conserved in the matter sector, which provides a valuable check on the evolution.
+This is an example for the evolution of a single Kerr black hole in $4\partial ST$, which also scalarises initially for the Type I coupling or depending on the value of the coupling and the spin for Type II couplings. See [this work](https://inspirehep.net/literature/2672311) and [this other work](https://inspirehep.net/literature/2676634).
