@@ -8,14 +8,12 @@ For the purposes of this page, we will refer to the [params.txt](https://github.
 
 ## Modified puncture gauge
 
-The most important parameters are the ones that control the regridding. If you want to fix the mesh hierarchy, you will need to set the regrid intervals to zero, i.e.
-   * `a0`
-so that the regridding only happens for the initial data. Note that the default for
-   * `b0`
-so that the tagged zones are not extended. This is because the fixed background code tags square boxes, and we want their size to be specific.
+   * `a0` is the value of the $a(x)$ function, which we set to be a constant.
+   * `b0` is the value of the $b(x)$ function, which we set to be a constant.
 
 ## Coupling and potential
 
-* `lambda_GB` = $M \mu$ sets the ratio between the scalar field mass, $\mu$, and the mass of the BH $M$.
-* `cutoff_GB` is the initial the amplitude of the field
-* `factor_GB` is the mass parameter of the BH, $M$, usually set to 1.
+* `lambda_GB` is the coupling constant in the Gauss-Bonnet coupling $f(\phi)$.
+* `cutoff_GB` is the value of $r_0$ or $\chi_0$ for the excision of the Gauss-Bonnet terms.
+* `factor_GB`=$\tau$ is the parameter in the excision function.
+* `g2`is the value of the $g_2(\phi)$ coupling, which we set to be a constant
