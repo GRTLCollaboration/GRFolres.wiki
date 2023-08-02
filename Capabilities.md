@@ -13,9 +13,10 @@ GRModified uses a lot of the features and follows a similar design philosophy to
     - V_of_phi: the potential of the scalar field.
     - dVdphi: the derivative of the potential respect to $\phi$.
 
-* Excision - In the puncture approach the excision of the region inside the apparent horizon is not needed (in contrast to Generalised Harmonic Coordinates). However, the equations can be changed in this region without affecting the rest of the spacetime. Therefore, in order to avoid possible issues near the singularity with the extra terms coming from modified gravity we slightly modify the coupling $f(\phi)$ so that it vanishes in the singularity and then smoothly transitions to its value before reaching the apparent horizon. This has been implemented in two ways:
-    - With the radial coordinate $r$ that measures the distance to the black hole: $f(\phi)\to\frac{f(\phi)}{1+e^{-\tau(r-r_0)}}$
-    - With the conformal factor $\chi$: $f(\phi)\to\frac{f(\phi)}{1+e^{-\tau(\chi-\chi_0)}}$
+* Excision - In the puncture approach the excision of the region inside the apparent horizon is not needed (in contrast to Generalised Harmonic Coordinates). However, the equations can be changed in this region without affecting the rest of the spacetime. Therefore, in order to avoid possible issues near the singularity with the extra terms coming from modified gravity we slightly modify the coupling $f(\phi)$ so that it vanishes in the singularity and then smoothly transitions to its value before reaching the apparent horizon. This has been implemented in two ways,
+    - with the radial coordinate $r$ that measures the distance to the black hole: $f(\phi)\to\frac{f(\phi)}{1+e^{-\tau(r-r_0)}}$, or
+    - With the conformal factor $\chi$: $f(\phi)\to\frac{f(\phi)}{1+e^{-\tau(\chi-\chi_0)}}$,
+
 where $\tau$, $r_0$ and $\chi_0$ have to be chosen so that the function is smooth enough and this only affect the region inside the apparent horizon.
 
 
