@@ -6,6 +6,6 @@ If you intend to use an existing example with a new set of parameters, a new sub
 
 If you intent to made modifications to the code, the first step is to create a new project-specific folder in 'Examples'. The easiest way to do this is by copying and modifying an existing example, changing the file names and include guards as necessary.
 
-If your example includes a new background metric or new matter fields, these can be placed in the 'Background' or 'Matter' folders inside the 'Source' directory. The existing classes in these folders should not be modifed. If your new class is similar to an existing class, it may be easiest to inherit from that class.
+If your example includes a new modified gravity, this can be placed in the 'Source' directory. The existing classes in these folders should not be modifed. If your new class is similar to an existing class, it may be easiest to inherit from that class.
 
 Running 'make all' in the GRModified folder will compile all examples and tests, and should be done regularly to ensure that new changes have not affected the existing examples or tests.
