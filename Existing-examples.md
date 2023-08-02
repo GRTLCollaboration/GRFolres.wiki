@@ -4,7 +4,7 @@ This is an example in which a complex scalar field evolves around a black hole t
 
 It includes diagnostics that measure the fluxes of energy and linear momentum at a given radius that can be reconciled to the dynamical friction effects and the gain in energy and momentum of the spacetime. Note that whilst energy is conserved due to the time symmetry of the metric, linear momentum is not because there is no translational symmetry of the metric in the x direction, this is why the latter component has an additional source term (that is in effect the dynamical friction).
 
-# $4\partial$ST Kerr BH example
+# 4dST Kerr BH example
 
 The background is a stationary Kerr solution in Kerr Schild coordinates, and the matter content is a real scalar field that asymptotes to a constant density value (a spatially constant field with a time varying amplitude). It is similar to the set up described in [this work](https://inspirehep.net/literature/1830474).
 
