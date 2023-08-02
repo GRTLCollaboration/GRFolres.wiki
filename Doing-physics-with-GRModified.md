@@ -12,7 +12,7 @@ This section contains the following:
 2. A description of the existing examples
   * [[Existing examples | Existing examples]]
 
-3. A guide to the parameters specific to the fixed background code
+3. A guide to the parameters specific to this modified gravity code
   * [[Guide to parameters | Guide to parameters]]
 
 4. A description of how to make a new Example and/or Source code
