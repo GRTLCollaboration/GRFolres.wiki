@@ -7,9 +7,9 @@ GRModified uses a lot of the features and follows a similar design philosophy to
 * Matrix inversion - For $4\partial ST$ (and other modified gravity theories) the additional terms that add up to the right hand side (rhs) of the $3+1$ variables include terms which depend (linearly) on the time derivative of those variables. Therefore, in order to solve the full non-linear equations one needs to express the rhs of those variables as a linear system. The function that computes the matrix on the lhs and solves the linear system is written in the class EsGB (using the library LAPACK) and is called in the class ModifiedCCZ4.
 
 * Coupling and potential - The EsGB class is templated over the coupling to the modified gravity terms and the potential of the scalar field, which computes the following parameters:
-    - dfdphi: the derivative of the coupling $f(\phi)$ with respect to $\phi$.
+    - dfdphi: the derivative of the coupling to the Gauss-Bonnet curvature $f(\phi)$ with respect to $\phi$.
     - df2dphi2: the second derivative of the coupling $f(\phi)$ with respect to $\phi$.
-    - g2: the coupling to the square of the kinetic term of the scalar field.
+    - g2: the coupling to the square of the kinetic term of the scalar field $g_2$.
     - V_of_phi: the potential of the scalar field.
     - dVdphi: the derivative of the potential respect to $\phi$.
 
