@@ -1,4 +1,4 @@
-## Modified puncture gauge:
+## Modified puncture gauge
 
 For the modified puncture approach used we perform the following replacement in the equations of motions:
 
