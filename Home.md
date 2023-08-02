@@ -12,7 +12,7 @@ The current capabilities of the GRModified code are detailed on the page [[Capab
 
 In particular, if you are a supervisor planning to ask your student to work with GRModified, please consider whether you have sufficient background in numerical relativity and C++ coding to support them properly. We are unable to provide in depth support and whilst we have done our best to make it accessible, the code is far from straightforward for new users, especially those without an HPC background.
 
-* *I want to know how to compile and run some examples to see how it works, like a scalar field on a black hole background*
+* *I want to know how to compile and run some examples to see how it works, like a Kerr black hole in Einstein scalar Gauss Bonnet gravity*
 
 You will need to follow the [[Getting started|Getting started]] part of the wiki. It is designed to be worked through sequentially and assumes only a basic knowledge of the command line. Note that although some guidance on laptop compilation is given, to run any kind of meaningful example you will need access to a high performance computing cluster.
 
