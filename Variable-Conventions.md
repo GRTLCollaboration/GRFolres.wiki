@@ -9,4 +9,4 @@ Regarding the expressions for the couplings $g_2(\phi)$ and $f(\phi)$, the first
     - Shift-symmetric: $f(\phi)\propto\phi$.
 * Type II coupling: those such that $f'(0)=0$, for which black holes can either be hairy or non-hairy. Some examples are:
     - Quadratic: $f(\phi)\propto\phi^2$.
-    - Exponential: $f(\phi)\prop to 1-e^{-\beta\phi^2(1+\kappa\phi^2)}$, where $\beta$ and $\kappa$ are constants.
+    - Exponential: $f(\phi)\propto 1-e^{-\beta\phi^2(1+\kappa\phi^2)}$, where $\beta$ and $\kappa$ are constants.
