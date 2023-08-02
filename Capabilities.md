@@ -4,7 +4,7 @@ GRModified uses a lot of the features and follows a similar design philosophy to
 
 * Modified puncture gauge - The equations are written in a formalism that differs from the standard BSSN or CCZ4 approach by adding extra functions $a(x)$ and $b(x)$ (depending on the coordinates), which modify the speed of propagation of the gauge modes and ensure well-posedness when adding the modified gravity contributions.
 
-* Matrix inversion - For $4\partial ST$ (and other modified gravity theories) the additional terms that add up to the right hand side (rhs) of the $3+1$ variables include terms which depend (linearly) on the time derivative of those variables. Therefore, in order to solve the full non-linear equations one needs to express the rhs of those variables as a linear system. The function that computes the matrix on the lhs and solves the linear system is written in the class EsGB (using the library LAPACK) and is called in the class ModifiedCCZ4
+* Matrix inversion - For $4\partial ST$ (and other modified gravity theories) the additional terms that add up to the right hand side (rhs) of the $3+1$ variables include terms which depend (linearly) on the time derivative of those variables. Therefore, in order to solve the full non-linear equations one needs to express the rhs of those variables as a linear system. The function that computes the matrix on the lhs and solves the linear system is written in the class EsGB (using the library LAPACK) and is called in the class ModifiedCCZ4.
 
 * Coupling and potential - The EsGB class is templated over the coupling to the modified gravity terms and the potential of the scalar field, which computes the following parameters:
     - dfdphi: the derivative of the coupling $f(\phi)$ with respect to $\phi$.
@@ -22,4 +22,4 @@ The following are things for which we know code exists in some form with some me
 
 * Cubic Horndeski gravity - The equations for cubic Horndeski gravity have been implemented and should be added to GRModified. (GRChombo responsible members: T França/P Figueras)
 
-* High dimensional Gauss-Bonnet gravity - The equations for Einstein-Gauss-Bonnet theory in 4+1 dimensions have been implemented as in GRModified using the Cartoon formalism :-) (GRChombo responsible members: S Yao/P Figueras)
+* High dimensional Gauss-Bonnet gravity - The equations for Einstein-Gauss-Bonnet theory in 4+1 dimensions have been implemented as in GRModified using the Cartoon formalism. (GRChombo responsible members: S Yao/P Figueras)
