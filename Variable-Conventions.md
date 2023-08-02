@@ -7,7 +7,7 @@ where $Z^{\mu}$ are the constraints (as in the standard puncture gauge) and $\ha
    
  $$\tilde{g}^{\mu\nu}=g^{\mu\nu}-a(x)n^{\mu}n^{\nu}\,\qquad \hat{g}^{\mu\nu}=g^{\mu\nu}-b(x)n^{\mu}n^{\nu},$$
 
-with $a(x)$ and $b(x)$ being arbitrary functions such that $0\lt a(x)\lt b(x)$ and $n^{\mu}$ is the unit timelike vector normal to the t=const. hypersurfaces. Note that $a(x)=b(x)=0$ leads to the standard puncture gauge formulation , including the damping terms, whose coefficients $\kappa_1>0$ and $\kappa_2>-\tfrac{2}{2+b(x)}$ guarantee that constraint violating modes are exponentially suppressed. See [this work](https://inspirehep.net/literature/2672311) for further information.
+with $a(x)$ and $b(x)$ being arbitrary functions such that $0\lt a(x)\lt b(x)$ (though setting them to constant has been sufficient for us) and $n^{\mu}$ is the unit timelike vector normal to the t=const. hypersurfaces. Note that $a(x)=b(x)=0$ leads to the standard puncture gauge formulation , including the damping terms, whose coefficients $\kappa_1>0$ and $\kappa_2>-\tfrac{2}{2+b(x)}$ guarantee that constraint violating modes are exponentially suppressed. See [this work](https://inspirehep.net/literature/2672311) for further information.
 
 
 ## Four-Derivative Scalar-Tensor theory 
