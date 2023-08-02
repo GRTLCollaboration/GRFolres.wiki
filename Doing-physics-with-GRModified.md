@@ -6,14 +6,14 @@ Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 This section contains the following:
 
-1. A description of the existing examples
+1. A detailed description of the conventions used for the modified gravity contributions
+  * [[Variable conventions | Variable conventions]]
+
+2. A description of the existing examples
   * [[Existing examples | Existing examples]]
 
-2. A guide to the parameters specific to the fixed background code
+3. A guide to the parameters specific to the fixed background code
   * [[Guide to parameters | Guide to parameters]]
-
-3. A detailed description of the conventions used for the modified gravity contributions
-  * [[Variable conventions | Variable conventions]]
 
 4. A description of how to make a new Example and/or Source code
   * [[Adding Examples|Adding Examples]]
