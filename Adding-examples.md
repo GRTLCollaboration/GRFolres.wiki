@@ -4,8 +4,8 @@ Here we outline the general process for adding a new example to the GRModified c
 
 If you intend to use an existing example with a new set of parameters, a new sub-folder should be created inside the relevant example folder. This sub-folder should contain a jobscript and the new parameter files, which can both be made by copying and modifying the existing files.
 
-If you intent to made modifications to the code, the first step is to create a new project-specific folder in 'Examples'. The easiest way to do this is by copying and modifying an existing example, changing the file names and include guards as necessary.
+If you intend to made modifications to the code, the first step is to create a new project-specific folder in 'Examples'. The easiest way to do this is by copying and modifying an existing example, changing the file names and include guards as necessary.
 
-If your example includes a new modified gravity, this can be placed in the 'Source' directory. The existing classes in these folders should not be modifed. If your new class is similar to an existing class, it may be easiest to inherit from that class.
+If your example includes a new modified gravity model that may be used by others, this can be placed in the 'Source' directory. The existing classes in these folders should not be modifed. If your new class is similar to an existing class, it may be easiest to inherit from that class. In general we consider the couplings to be example specific, so they live in the examples folders, but default templates can be found in the source code.
 
 Running 'make all' in the GRModified folder will compile all examples and tests, and should be done regularly to ensure that new changes have not affected the existing examples or tests.
