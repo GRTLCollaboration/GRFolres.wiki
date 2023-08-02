@@ -12,8 +12,8 @@ This section contains the following:
 2. A guide to the parameters specific to the fixed background code
   * [[Guide to parameters | Guide to parameters]]
 
-3. A more detailed description of the extraction and integration of diagnostic variables
-  * [[Extraction and integration | Extraction and integration]]
+3. A detailed description of the conventions used for the modified gravity contributions
+  * [[Variable conventions | Variable conventions]]
 
 4. A description of how to make a new Example and/or Source code
   * [[Adding Examples|Adding Examples]]
