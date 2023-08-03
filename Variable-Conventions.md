@@ -14,7 +14,7 @@ with $a(x)$ and $b(x)$ being arbitrary functions such that $0\lt a(x)\lt b(x)$ (
 
 The action of the Four-Derivative Scalar-Tensor theory ($4\partial ST$) yields
 
-$$S=\int d^4\sqrt{-g}\left(\frac{R}{16\pi G}+X + V(\phi) + g_2(\phi)X^2 + f(\phi)\mathcal{R}^{\text{GB}} \right),$$
+$$S=\int d^4\sqrt{-g}\left(\frac{R}{16\pi G}+X - V(\phi) + g_2(\phi)X^2 + f(\phi)\mathcal{R}^{\text{GB}} \right),$$
 
 where $X=-\frac{1}{2}(\partial_{\mu}\phi)^2$, $\mathcal{R}^{\text{GB}}=R^2-4R_{\mu\nu}R^{\mu\nu}+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ and $f(\phi)$ and $g_2(\phi)$ are the couplings to the modified gravity contributions. Note that some proportionality factors in the code differ from the ones described in the literature (the goal in the code is that the example should reproduce exactly the minimally coupled scalar field class when the additional modified gravity terms are turned off). We can easily match the other conventions by suitably rescaling $\phi$, $g_2(\phi)$ and $f(\phi)$.
 
