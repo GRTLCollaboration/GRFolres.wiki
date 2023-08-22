@@ -7,4 +7,4 @@ This is an example in which a binary black hole evolves in $4\partial ST$, eithe
 This is an example for the evolution of a single Kerr black hole in $4\partial ST$, which also scalarises initially for the Type I coupling or depending on the value of the coupling and the spin for Type II couplings. See [this work](https://inspirehep.net/literature/2672311) and [this other work](https://inspirehep.net/literature/2676634).
 
 # TestField $\bf{4\partial ST}$ Binary BH example
-This is an example for the evolution of black hole binary in the test-field limit of the $4\partial ST$ theory, where the dynamics of gravity sector is governed by Einstein equation which provides a background for the matter field, whilst the scalar field evolves with Gauss-Bonnet corrections. 
+This is an example for the evolution of black hole binary in the test-field limit of the $4\partial ST$ theory, where the dynamics of gravity sector is governed by Einstein equation which provides a background for the matter field, whilst the scalar field evolves with the full equation in $4\partial ST$ theory. 
