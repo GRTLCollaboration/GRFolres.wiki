@@ -7,11 +7,11 @@ Once you have done that, come back here and do the following:
 
 ***
 
-Clone the GRModified repository locally using
+Clone the GRFolres repository locally using
 
     git clone https://github.com/GRChombo/ModifiedGravity.git
 
-If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRChomboModified repository unless you have contacted us about an update.
+If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRFolres repository unless you have contacted us about an update.
 
 You should have already set the shell environment variable `CHOMBO_HOME` as the path to the Chombo library using a command like:
 
@@ -29,7 +29,7 @@ Go to `Examples/EsGBBinaryBH` and run
 
 This should compile without errors. See [GRChombo Compilation FAQ](https://github.com/GRChombo/GRChombo/wiki/Compilation-FAQ) for advice on common errors.
 
-If this example works, go to the base GRModified directory and run
+If this example works, go to the base GRFolres directory and run
 
     make test -j 8
 
