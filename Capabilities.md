@@ -1,4 +1,4 @@
-GRModified uses a lot of the features and follows a similar design philosophy to [GRChombo](https://github.com/GRChombo/GRChombo/wiki). The key difference is that it includes the contributions to the Einstein Equations coming from certain modified gravity theories, in particular, it currently implements the Four-Derivative Scalar-Tensor theory of gravity ($4\partial ST$) - the most general parity invariant EFT of gravity with terms up to derivatives to the 4th power (but still with second order equations of motion), for which the action is given in [[Variable conventions | Variable conventions ]].
+GRFolres uses a lot of the features and follows a similar design philosophy to [GRChombo](https://github.com/GRChombo/GRChombo/wiki). The key difference is that it includes the contributions to the Einstein Equations coming from certain modified gravity theories, in particular, it currently implements the Four-Derivative Scalar-Tensor theory of gravity ($4\partial ST$) - the most general parity invariant EFT of gravity with terms up to derivatives to the 4th power (but still with second order equations of motion), for which the action is given in [[Variable conventions | Variable conventions ]].
 
 For this class of modified gravity the standard $3+1$ CCZ4 formulation used in GRChombo is not well-posed, hence the code also implements a modified puncture gauge - a version of the modified Generalised Harmonic Gauge suggested by [Kovacs and Reall](https://inspirehep.net/literature/1784823) adapted for singularity avoiding coordinates.
 
@@ -30,6 +30,6 @@ The following are things for which we know code exists in some form with some me
 
 * EsGB initial conditions - The CTTK approach has been adapted to treat the additional EsGB terms for general initial configurations of the scalar field. (GRChombo responsible members: S Brady/K Clough)
 
-* Cubic Horndeski gravity - The equations for cubic Horndeski gravity have been implemented and will be added to GRModified. (GRChombo responsible members: T França/P Figueras)
+* Cubic Horndeski gravity - The equations for cubic Horndeski gravity have been implemented and will be added to GRFolres. (GRChombo responsible members: T França/P Figueras)
 
-* Higher dimensional Gauss-Bonnet gravity - The equations for Einstein-Gauss-Bonnet theory in 4+1 dimensions have been implemented as in GRModified using the Cartoon formalism. (GRChombo responsible members: S Yao/P Figueras)
+* Higher dimensional Gauss-Bonnet gravity - The equations for Einstein-Gauss-Bonnet theory in 4+1 dimensions have been implemented as in GRFolres using the Cartoon formalism. (GRChombo responsible members: S Yao/P Figueras)
