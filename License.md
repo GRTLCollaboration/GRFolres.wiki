@@ -1,4 +1,4 @@
-GRModified is made publicly available under the 3 clause BSD license.
+GRFolres is made publicly available under the 3 clause BSD license.
 
 ### Copyright 2023, GRChombo Collaboration
 
