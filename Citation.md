@@ -1,6 +1,6 @@
-We would be grateful if, when using GRModified, you cited our work. This ensures that all our developers get credit for the code. 
+We would be grateful if, when using GRFolres, you cited our work. This ensures that all our developers get credit for the code. 
 
-A reference for GRModified will appear shortly - until then please use the citation for the GRChombo JOSS paper:
+A reference for GRFolres will appear shortly - until then please use the citation for the GRChombo JOSS paper:
 
 ```
 @article{Andrade2021,
