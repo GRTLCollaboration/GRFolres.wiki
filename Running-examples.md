@@ -1,4 +1,4 @@
-Go to one of the subdirectories of the Example folders, for example, EsGBBinaryBH and type:
+Go to one of the subdirectories of the Example folders, for example, BinaryBH4dST and type:
 
     make all
 
