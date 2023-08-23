@@ -15,5 +15,5 @@ For the purposes of this page, we will refer to the [params.txt](https://github.
 
 * `lambda_GB` is the coupling constant in the Gauss-Bonnet coupling $f(\phi)$.
 * `cutoff_GB` is the value of $r_0$ or $\chi_0$ for the excision of the Gauss-Bonnet terms.
-* `factor_GB` =$\tau$ is the parameter in the excision function.
+* `factor_GB` $=\tau$ is the parameter in the excision function.
 * `g2`is the value of the $g_2(\phi)$ coupling, which we set to be a constant
