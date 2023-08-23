@@ -18,7 +18,7 @@ You will need to follow the [[Getting started|Getting started]] part of the wiki
 
 * *I have some experience in numerical simulations in GR and want to understand how to use and amend the code for my research project*
 
-You will probably still need to follow the compilation instructions in [[Getting started|Getting started]] before moving on to the sections on [[Doing physics with GRModified | Doing physics with GRModified]]. These pages only give a broad outline of the structure of the code and our design philosophy for new examples. If you need further guidance you should [[contact us | Contact us]], and we will do our best to help. (However, note that the informal GRChombo motto is "if you want it, you build it".) Please note our [[License | License]] and [[Citation | Citation]] guidance.
+You will probably still need to follow the compilation instructions in [[Getting started|Getting started]] before moving on to the sections on [[Doing physics with GRFolres | Doing physics with GRFolres]]. These pages only give a broad outline of the structure of the code and our design philosophy for new examples. If you need further guidance you should [[contact us | Contact us]], and we will do our best to help. (However, note that the informal GRChombo motto is "if you want it, you build it".) Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 * *I use GRFolres and I want to report a bug*
 
@@ -28,6 +28,6 @@ If you updated an old version of the code to the latest version, you may want to
 
 * *I use GRFolres and I want to contribute to the code*
 
-Great! Please see [[Contributing to GRModified | Contributing to GRModified]] for more details.
+Great! Please see [[Contributing to GRFolres | Contributing to GRFolres]] for more details.
 
 **DISCLAIMER: Whilst we have done our best to only include things which are well tested, we can't guarantee that everything works perfectly. Use of GRFolres is at your own risk!**
