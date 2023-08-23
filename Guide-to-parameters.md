@@ -1,4 +1,4 @@
-Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a description of the key parameters for GRModified.
+Although many of the parameters in the params.txt file are self explanatory and commented, this page aims to provide a description of the key parameters for GRFolres.
 
 The GRChombo parameter guide can be found [here](https://github.com/GRChombo/GRChombo/wiki/Guide-to-parameters), which will cover the majority of the variables.
 
