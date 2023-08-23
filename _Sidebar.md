@@ -10,13 +10,13 @@
   * [[Running examples | Running examples]]
   * [[Visualising outputs|Visualising outputs]]
 
-* [[Doing physics with GRModified | Doing physics with GRModified]]
+* [[Doing physics with GRFolres | Doing physics with GRFolres]]
   * [[Variable Conventions | Variable Conventions]]
   * [[Existing examples | Existing examples]]
   * [[Guide to parameters | Guide to parameters]]
   * [[Adding examples|Adding examples]]
 
-* [[Contributing to GRModified | Contributing to GRModified]]
+* [[Contributing to GRFolres | Contributing to GRFolres]]
 
 * [[Contact us | Contact us]]
 
