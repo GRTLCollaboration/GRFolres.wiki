@@ -23,7 +23,7 @@ and now similarly you need to set the variable `GRCHOMBO_SOURCE` as the path to 
 
 This command can also be added to the `.bashrc` or `.profile` file in your home directory so it is set automatically each time you login.
 
-Go to `Examples/EsGBBinaryBH` and run
+Go to `Examples/BinaryBH4dST` and run
 
     make all
 
