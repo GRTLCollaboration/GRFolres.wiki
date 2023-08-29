@@ -9,7 +9,7 @@ Once you have done that, come back here and do the following:
 
 Clone the GRFolres repository locally using
 
-    git clone https://github.com/GRChombo/ModifiedGravity.git
+    git clone https://github.com/GRChombo/GRFolres.git
 
 If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRFolres repository unless you have contacted us about an update.
 
