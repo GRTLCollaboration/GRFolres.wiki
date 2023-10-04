@@ -1,6 +1,19 @@
 We would be grateful if, when using GRFolres, you cited our work. This ensures that all our developers get credit for the code. 
 
-A reference for GRFolres will appear shortly - until then please use the citation for the GRChombo JOSS paper:
+The citation for the GRFolres papers we have submitted for review in JOSS is:
+
+```
+@article{AresteSalo:2023hcp,
+    author = "Arest\'e Sal\'o, Llibert and Brady, Sam E. and Clough, Katy and Doneva, Daniela and Evstafyeva, Tamara and Figueras, Pau and Fran\c{c}a, Tiago and Rossi, Lorenzo and Yao, Shunhui",
+    title = "{GRFolres: A code for modified gravity simulations in strong gravity}",
+    eprint = "2309.06225",
+    archivePrefix = "arXiv",
+    primaryClass = "gr-qc",
+    month = "9",
+    year = "2023"
+}
+```
+The bibtex reference for the published GRChombo JOSS paper is:
 
 ```
 @article{Andrade2021,
