@@ -4,4 +4,4 @@ If you write a feature and think it would be useful to other users, again please
 
 Our general procedure for adding features to the code, updating the wiki and coding conventions can be found in [Contributing to GRChombo](https://github.com/GRChombo/GRChombo/wiki/Contributing-to-GRChombo).
 
-For more general tips and tricks on compilation, debugging and visualisation, check out the GRchombo [tips and tricks](https://github.com/GRChombo/GRChombo/wiki/Tips-and-tricks)
+For more general tips and tricks on compilation, debugging and visualisation, check out the GRChombo [tips and tricks](https://github.com/GRChombo/GRChombo/wiki/Tips-and-tricks)
