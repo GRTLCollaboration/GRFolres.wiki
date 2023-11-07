@@ -20,7 +20,7 @@ Several examples of such classes are provided, for shift symmetric and exponenti
 
 * Excision - In the puncture approach, numerical excision of the region inside the apparent horizon is not needed (in contrast to Generalised Harmonic Coordinates). However, the equations can in principle be changed in this region without affecting the rest of the spacetime, and this is usually necessary since close to the singularity EsGB type theories develop non hyperbolic regions. Therefore the code allows the user to modify the coupling $f(\phi)$ so that it vanishes in the singularity and then smoothly transitions to its chosen value before reaching the apparent horizon. This has been implemented in two ways,
     - using the radial coordinate $r$ that measures the distance to the black hole: $f(\phi)\to f(\phi)/(1+e^{-\tau(r-r_0)})$, or
-    - using the conformal factor $\chi$: $f(\phi)\to f(\phi)(1+e^{-\tau(\chi-\chi_0)})$,
+    - using the conformal factor $\chi$: $f(\phi)\to f(\phi)/(1+e^{-\tau(\chi-\chi_0)})$,
 where $\tau$, $r_0$ and $\chi_0$ have to be chosen so that the function is smooth enough and only affects the region inside the apparent horizon.
 
 
