@@ -30,6 +30,4 @@ The following are things for which we know code exists in some form with some me
 
 * EsGB initial conditions - The CTTK approach has been adapted to treat the additional EsGB terms for general initial configurations of the scalar field. (GRChombo responsible members: S Brady/K Clough)
 
-* Cubic Horndeski gravity - The equations for cubic Horndeski gravity have been implemented and will be added to GRFolres. (GRChombo responsible members: T França/P Figueras)
-
 * Higher dimensional Gauss-Bonnet gravity - The equations for Einstein-Gauss-Bonnet theory in 4+1 dimensions have been implemented as in GRFolres using the Cartoon formalism. (GRChombo responsible members: S Yao/P Figueras)
