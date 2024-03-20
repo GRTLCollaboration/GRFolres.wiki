@@ -2,7 +2,7 @@ GRFolres uses a lot of the features and follows a similar design philosophy to [
 
 For this class of modified gravity the standard $3+1$ CCZ4 formulation used in GRChombo is not well-posed, hence the code also implements a modified puncture gauge - a version of the modified Generalised Harmonic Gauge suggested by [Kovacs and Reall](https://inspirehep.net/literature/1784823) adapted for singularity avoiding coordinates.
 
-The design of the code is sufficiently flexible that we can add alternative modifications in future with minimal changes, such as the G3 terms of the Horndeski action.
+The design of the code is sufficiently flexible that we can add alternative modifications in future with minimal changes, such as the general expression of the Horndeski action.
 
 ## Current key features in the public code
 
@@ -16,6 +16,7 @@ The design of the code is sufficiently flexible that we can add alternative modi
     - g2: the coupling to the square of the kinetic term $X^2$ of the scalar field $g_2$.
     - V_of_phi: the potential of the scalar field $\phi$.
     - dVdphi: the derivative of the potential with respect to the field $\phi$.
+
 Several examples of such classes are provided, for shift symmetric and exponential couplings, which should be easy to adapt to other cases.
 
 * Excision - In the puncture approach, numerical excision of the region inside the apparent horizon is not needed (in contrast to Generalised Harmonic Coordinates). However, the equations can in principle be changed in this region without affecting the rest of the spacetime, and this is usually necessary since close to the singularity EsGB type theories develop non hyperbolic regions. Therefore the code allows the user to modify the coupling $f(\phi)$ so that it vanishes in the singularity and then smoothly transitions to its chosen value before reaching the apparent horizon. This has been implemented in two ways,
