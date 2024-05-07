@@ -8,6 +8,9 @@ This is an example for the evolution of a single spinning black hole in $4\parti
 
 For this example we include a reference test result for the value of the normalised $L^2$ norm of the Hamiltonian $\mathcal{H}$ and momentum $\mathcal{M}=\sqrt{{\mathcal{M}}_i {\mathcal{M}}^i}$ constraints and the scalar field density $\rho^{SF}$ across all the grid for a black hole with spin parameter $a=0.8M$ and an exponential quadratic coupling of the type $\lambda(\phi)=\frac{\lambda^{GB}}{2\sigma}(1-e^{-\sigma\phi^2})$. 
 
+[ref_test.pdf](https://github.com/GRTLCollaboration/GRFolres/files/15231897/ref_test.pdf)
+[ref_test_phi.pdf](https://github.com/GRTLCollaboration/GRFolres/files/15231901/ref_test_phi.pdf)
+
 # TestField <math>4&part;ST</math> Binary BH example
 
 This is an example for the evolution of a black hole binary in the test-field limit of the $4\partial ST$ theory, where the dynamics of gravity sector is governed by Einstein equation of GR, and provides a background for the scalar field, which evolves with the full equation in $4\partial ST$ theory. This setup was used in [this work](https://inspirehep.net/literature/2617416).
