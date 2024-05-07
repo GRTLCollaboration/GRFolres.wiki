@@ -4,7 +4,9 @@ This is an example in which a binary black hole evolves in $4\partial ST$, eithe
 
 # <math>4&part;ST</math> Kerr BH example
 
-This is an example for the evolution of a single Kerr black hole in $4\partial ST$, which also scalarises initially for the Type I coupling or depending on the value of the coupling and the spin for Type II couplings. See [this work](https://inspirehep.net/literature/2672311) and [this other work](https://inspirehep.net/literature/2676634) for examples of how it can be used.
+This is an example for the evolution of a single spinning black hole in $4\partial ST$, which also scalarises initially for the Type I coupling or depending on the value of the coupling and the spin for Type II couplings. See [this work](https://inspirehep.net/literature/2672311) and [this other work](https://inspirehep.net/literature/2676634) for examples of how it can be used.
+
+For this example we include a reference test result for the value of the normalised $L^2$ norm of the constraints and the scalar field density across all the grid for a black hole with spin parameter $a=0.8M$ and an exponential quadratic coupling of the type $\lambda(\phi)=\frac{\lambda^{GB}}{2\sigma}(1-e^{-\sigma\phi^2})$. 
 
 # TestField <math>4&part;ST</math> Binary BH example
 
